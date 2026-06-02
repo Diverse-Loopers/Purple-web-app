@@ -1,0 +1,47 @@
+.profile-page { padding-bottom: 48px; }
+.profile-header {
+  display: flex; align-items: center; gap: 20px;
+  background: linear-gradient(135deg, var(--secondary), #064d12);
+  border-radius: var(--radius-lg); padding: 28px 24px; margin-bottom: 24px; color: #fff;
+}
+.profile-avatar {
+  width: 72px; height: 72px; border-radius: 50%;
+  background: var(--primary); color: var(--text);
+  font-size: 28px; font-weight: 800;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0; box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+.profile-name { font-size: 22px; font-weight: 800; margin-bottom: 4px; }
+.profile-email { font-size: 13px; opacity: 0.85; margin-bottom: 8px; }
+.profile-card {
+  background: #fff; border: 1px solid var(--border); border-radius: var(--radius-md);
+  padding: 20px; margin-bottom: 16px; display: flex; flex-direction: column; gap: 16px;
+}
+.profile-card-header { display: flex; align-items: center; justify-content: space-between; }
+.edit-btn {
+  display: flex; align-items: center; gap: 6px;
+  background: var(--surface); border: 1px solid var(--border);
+  padding: 6px 14px; border-radius: 8px; font-size: 13px;
+  font-weight: 600; cursor: pointer; transition: var(--transition);
+}
+.edit-btn:hover { border-color: var(--primary); background: var(--primary-light); }
+.profile-value { font-size: 15px; color: var(--text); font-weight: 500; }
+.profile-links {
+  background: #fff; border: 1px solid var(--border); border-radius: var(--radius-md);
+  overflow: hidden; margin-bottom: 20px;
+}
+.profile-link-item {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 16px 20px; font-size: 15px; font-weight: 500;
+  text-decoration: none; color: var(--text); transition: var(--transition);
+  border-bottom: 1px solid var(--border);
+}
+.profile-link-item:last-child { border-bottom: none; }
+.profile-link-item:hover { background: var(--surface); color: var(--secondary); }
+.logout-btn {
+  display: flex; align-items: center; gap: 8px; justify-content: center;
+  width: 100%; padding: 14px; border-radius: var(--radius-sm);
+  background: #fee2e2; border: 1px solid #fca5a5; color: var(--danger);
+  font-size: 15px; font-weight: 600; cursor: pointer; transition: var(--transition);
+}
+.logout-btn:hover { background: var(--danger); color: #fff; }

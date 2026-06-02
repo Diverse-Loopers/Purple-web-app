@@ -1,0 +1,15 @@
+.admin-login-page {
+  min-height: 100vh; display: flex; align-items: center; justify-content: center;
+  background: radial-gradient(ellipse at 50% 50%, var(--surface) 0%, var(--bg) 70%);
+  padding: 20px;
+}
+.admin-login-card {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); padding: 40px;
+  width: 100%; max-width: 380px; text-align: center;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+}
+.admin-login-logo { font-size: 52px; margin-bottom: 12px; }
+.admin-login-title { font-size: 24px; font-weight: 800; color: var(--text); }
+.admin-login-sub { font-size: 13px; color: var(--text-muted); margin-bottom: 28px; }
+.admin-login-form { text-align: left; }
